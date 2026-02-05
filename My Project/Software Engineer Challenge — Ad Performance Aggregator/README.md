@@ -1,6 +1,6 @@
 # FV-SEC001 – Ad Performance Aggregator
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ad_aggregator/
