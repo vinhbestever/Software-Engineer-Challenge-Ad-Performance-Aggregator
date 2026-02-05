@@ -18,26 +18,6 @@ ad_aggregator/
 
 ---
 
-## 📥 Input Data
-
-### CSV Schema
-
-| Column      | Type    | Description            |
-| ----------- | ------- | ---------------------- |
-| campaign_id | string  | Campaign identifier    |
-| date        | string  | Date (YYYY-MM-DD)      |
-| impressions | integer | Number of impressions  |
-| clicks      | integer | Number of clicks       |
-| spend       | float   | Advertising cost (USD) |
-| conversions | integer | Number of conversions  |
-
-### Notes
-
-- The file is processed **line-by-line** using streaming.
-- The entire dataset is **never loaded into memory**.
-- Aggregation is performed incrementally per campaign.
-
----
 
 ## How to Run (Local)
 
@@ -141,8 +121,6 @@ Elapsed time (wall clock): ~50.83 seconds
 Peak memory usage: ~31.9 MB (maximum resident set size)
 Memory footprint: ~14.2 MB (peak memory footprint)
 ```
-
-The low memory footprint is achieved through streaming CSV processing and lightweight in-memory aggregation structures.
 
 ---
 
